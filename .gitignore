@@ -12,6 +12,19 @@ dist
 dist-ssr
 *.local
 
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Test and coverage output
+coverage
+
+# Cache and temp files
+.cache
+.eslintcache
+*.tmp
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
